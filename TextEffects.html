@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    .text1{
+        width:200px;
+        border:1px solid black;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: clip;
+    }
+    .text2{
+        width:200px;
+        border:1px solid black;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    p:hover{
+        /*upon hovering the text will be visible */
+        overflow: visible;
+    }
+</style>
+</head>
+<body>
+    <!--word wrap property enables to break a long word
+      word wrap:break-word;  -->
+    <!--text overflow property-->
+  <h1>Overflow:hidden;</h1>
+  <h4>text-overflow:clip;</h4>
+    <p class="text1">Mwari menyera if my darkest fades away tell me it will be okay</p>
+
+   <h2>Overflow:hidden;</h2>
+  <h4>text-overflow:ellipsis;</h4>
+    <p class="text2">Mwari menyera if my darkest fades away tell me it will be okay</p>  
+</body>
+</html>

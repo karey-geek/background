@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1{
+            border:2px solid black;
+            width: 300px;
+            padding:2em;
+     /*in box shadow there is horizontal and vertical offset
+     accepts btwn 2 & 6 values
+     the 3rd 20px is for blur */       
+            box-shadow:20px 20px 20px;
+            margin-bottom:50px;
+        }
+        code{
+            color: grey;
+        }
+     .box2{
+         border:2px solid gray;
+         width: 300px;
+         padding:2em;
+         color:burlywood;
+         box-shadow:5px 10px 20px 20px;
+         /*the 4th 30px is for bringing out the blur..by default is black so you can change by placing color: property
+         you cant do % only px or 1em */
+         margin-bottom:50px;
+     }  
+     .box3{
+        width:300px;
+        border:2px solid gray;
+        padding:2em;
+        /*best is using rgba due to transparency
+        inset brings the shadow to the content */
+        color: peru;
+        box-shadow:inset 5px 5px 40px 15px ;
+     }
+     .box4{
+        width:300px;
+        border:2px solid grey;
+        padding:2em;
+/*Multiple Shadows with box-shadow */
+        box-shadow:5px 5px 8px blue , 8px 5px 8px red, 10px 5px  8px yellow  ;
+     }
+
+    </style>
+</head>
+<body>
+     <div class="box1">
+        <h1>The <code>Box Shadow</code> Property</h1>
+     </div>
+    
+   <div class="box2">
+    <h1>The <code>Box Shadow</code> Property</h1>
+   </div>  
+
+   <div class="box3">
+    <h1>The <code>Box Shadow</code> Property</h1>
+   </div>
+
+   <div class="box4">
+    <h1>The <code>Box Shadow</code> Property</h1>
+   </div>
+</body>
+</html>

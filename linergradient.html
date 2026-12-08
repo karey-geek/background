@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* a radial can either be an ellipse or a circle
+        radial-gradient(circle, red, yellow, green); */
+        .box1{
+            width:300px;
+            height:250px;
+            background-image: radial-gradient(purple 30%,pink 25%,yellow );
+            margin-bottom:15px;
+        }
+        .box9{
+            width:300px;
+            height:250px;
+            background-image:radial-gradient(circle,red 5%,yellow 60% ,green 5%);
+            margin-bottom:15px;
+        }
+
+        .box2{
+         width:300px;
+            height:250px;
+            background-image:linear-gradient( orange 50%,red);
+            margin-bottom: 15px;
+        }
+        .box3{
+         width:300px;
+         height:250px;
+        background-image:linear-gradient(to top left,black 10%,white 15%,black);
+        margin-bottom:15px;
+        }
+        .box4{
+         width:300px;
+         height:250px;
+        background-image:repeating-radial-gradient(white,white 10px,black 10px,black 20px);
+        margin-bottom:15px;
+        }
+        
+        .box5{
+         width:300px;
+         height:250px;
+        background-image:repeating-radial-gradient(pink,pink 10px,red 10px,purple 20px,blue 10%);
+        margin-bottom:10px;
+       }
+        .box6{
+         width:300px;
+         height:250px;
+        /*deg means degree */
+        background-image:repeating-linear-gradient(45deg,red,red 10px,green 20px,green 30px);
+        margin:10px;
+    }
+      .box7{
+         width:400px;
+         height:250px;
+        background-image:linear-gradient(to right,red,orange,yellow,green,blue,indigo,violet);
+        margin:10px;
+    }
+   .box8{
+         width:350px;
+         height:250px;
+        background-image:linear-gradient(to left,rgba(0,0,0,0),rgba(0,0,0,1));
+        margin-bottom:15px;
+    }
+    .box10{
+        width:300px;
+        height:250px;
+        background-image:conic-gradient(red,orange,yellow,green,blue,indigo,violet);
+        border-radius:50%;
+        margin-bottom:15px;
+    }
+    .box11{
+        width:300px;
+        height:250px;
+        background-image:conic-gradient(hwb(0 53% 7% / 0.912),hsl(51, 100%, 50%),rgb(135, 246, 135));
+        border-radius:50%;
+    }
+     .box12{
+        width:300px;
+        height:250px;
+        background-image:repeating-conic-gradient(rgb(29, 9, 13) 10%,rgb(244, 244, 70) 20%);
+        border-radius:50%;
+    }
+    
+
+    </style>
+</head>
+<body>
+    <!--linear gradient defines a color transition that goes in a straight line,it can go
+    up ,down ,up,to left,to right or diagonally
+    when we see ...background-image: linear-gradient(to right, red , yellow); means that red will start from right-->
+
+    <div class="box1"></div> 
+    
+    <div class="box2"></div>
+
+    <div class="box3"></div> 
+
+    <div class="box4"></div> 
+
+    <div class="box5"></div> 
+
+    <div class="box6"></div> 
+
+    <div class="box7"></div> 
+
+    <!--linear gradient uses transparency using rgba  -->
+    <div class="box8"></div> 
+
+    <div class="box9"></div> 
+<!--conic-gradient() you must define atleast 2 colors-->
+    <div class="box10"></div> 
+
+    <div class="box11"></div> 
+  
+ <!--repeating-conic-gradient-->   
+    <div class="box12"></div> 
+
+
+
+   
+
+
+
+
+</body>
+</html>
